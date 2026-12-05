@@ -7,7 +7,7 @@ on:
 
 jobs:
   docs-checks:
-    uses: canonical/operator-workflows/.github/workflows/docs.yaml@3046da45237aa86dcdcd83c299e1380842b473cc  # main
+    uses: canonical/operator-workflows/.github/workflows/docs.yaml@0c5bdfa9b3e4679bffb4b837d35585c1b695b266  # main
     permissions:
       contents: read
     secrets: inherit

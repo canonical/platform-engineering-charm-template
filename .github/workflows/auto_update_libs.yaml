@@ -6,7 +6,7 @@ on:
 
 jobs:
   auto-update-libs:
-    uses: canonical/operator-workflows/.github/workflows/auto_update_charm_libs.yaml@3046da45237aa86dcdcd83c299e1380842b473cc  # main
+    uses: canonical/operator-workflows/.github/workflows/auto_update_charm_libs.yaml@0c5bdfa9b3e4679bffb4b837d35585c1b695b266  # main
     permissions:
       contents: write
       pull-requests: write
