@@ -19,7 +19,7 @@ on:
 
 jobs:
   promote-charm:
-    uses: canonical/operator-workflows/.github/workflows/promote_charm.yaml@d6475f2b2fcc585a433000022f479cb7e8805a32  # main
+    uses: canonical/operator-workflows/.github/workflows/promote_charm.yaml@9d15b03256c647ab80fccffbb376cc1f8fbd4845  # main
     permissions:
       contents: write
     with:

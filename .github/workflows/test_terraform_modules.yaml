@@ -14,7 +14,7 @@ on:
 
 jobs:
   terraform-tests:
-    uses: canonical/operator-workflows/.github/workflows/terraform_modules_test.yaml@d6475f2b2fcc585a433000022f479cb7e8805a32  # main
+    uses: canonical/operator-workflows/.github/workflows/terraform_modules_test.yaml@9d15b03256c647ab80fccffbb376cc1f8fbd4845  # main
     permissions:
       contents: read
     secrets: inherit
